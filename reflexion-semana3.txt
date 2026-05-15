@@ -1,0 +1,6 @@
+Es importante que los proyectos de software tengan 
+un registro porque:
+Podemos modificar un proyectos
+podemos modificar archivos
+podemos clonar un archivo
+podemos añadir o quitar de un archivo

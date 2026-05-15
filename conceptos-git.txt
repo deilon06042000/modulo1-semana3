@@ -1,0 +1,8 @@
+Un repositorio es una herramienta que sirve para 
+registrar, organizar cambios en un proyecto.
+
+El commit sirve para guardar un registro de cambios
+realizados en el proyecto.
+
+El push nos sirve para mandar un proyecto desde la
+terminal al githud.
